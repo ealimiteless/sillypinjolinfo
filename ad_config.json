@@ -1,0 +1,30 @@
+{
+  "ads": {
+    "admob_app_id": "ca-app-pub-3940256099942544~3347511713",
+    "open_ad_id": "ca-app-pub-3940256099942544/9257395923",
+    "native_ad_id": "ca-app-pub-3940256099942544/2247696110",
+    "interstitial_ad_id": "ca-app-pub-3940256099942544/1033173712",
+    "banner_ad_id": "ca-app-pub-3940256099942544/6300978111",
+    "rewarded_ad_id": "ca-app-pub-3940256099942544/5224354917",
+    "is_ads_enabled": true,
+    "interstitial_interval": 2
+  },
+  "articles": [
+    {
+      "id": 1,
+      "title": "Cara Ajukan Pinjol Agar Cepat Cair",
+      "content": "Langkah pertama adalah memastikan skor kredit Anda dalam kondisi baik...",
+      "category": "Panduan"
+    }
+  ],
+  "loan_infos": [
+    {
+      "id": 1,
+      "name": "AdaKami",
+      "type": "Legal",
+      "registrationInfo": "Berizin dan Diawasi OJK",
+      "tip": "Gunakan untuk kebutuhan produktif."
+    }
+  ]
+}
+
