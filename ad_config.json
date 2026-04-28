@@ -1,12 +1,12 @@
 {
   "ads": {
-    "admob_app_id": "ca-app-pub-3940256099942544~3347511713",
-    "open_ad_id": "ca-app-pub-3940256099942544/9257395923",
-    "native_ad_id": "ca-app-pub-3940256099942544/2247696110",
-    "interstitial_ad_id": "ca-app-pub-3940256099942544/1033173712",
-    "banner_ad_id": "ca-app-pub-3940256099942544/6300978111",
-    "rewarded_ad_id": "ca-app-pub-3940256099942544/5224354917",
-    "is_ads_enabled": true,
+    "admob_app_id": "ca-app-pub-6335103216414556~7097170350",
+    "open_ad_id": "ca-app-pub-6335103216414556/3362867411",
+    "native_ad_id": "ca-app-pub-6335103216414556/6841223329",
+    "interstitial_ad_id": "ca-app-pub-6335103216414556/8855360184",
+    "banner_ad_id": "ca-app-pub-6335103216414556/6089596047",
+    "rewarded_ad_id": "ca-app-pub-6335103216414556/2049785748",
+    "is_ads_enabled": false,
     "interstitial_interval": 2
   },
   "articles": [
