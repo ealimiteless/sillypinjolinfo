@@ -6,7 +6,7 @@
     "interstitial_ad_id": "ca-app-pub-6335103216414556/8855360184",
     "banner_ad_id": "ca-app-pub-6335103216414556/6089596047",
     "rewarded_ad_id": "ca-app-pub-6335103216414556/2049785748",
-    "is_ads_enabled": false,
+    "is_ads_enabled": true,
     "interstitial_interval": 2
   },
   "articles": [
